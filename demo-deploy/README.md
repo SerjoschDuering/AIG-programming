@@ -41,3 +41,5 @@ Follow **[SHIP-CHECKLIST.md](SHIP-CHECKLIST.md)**. Two tracks:
 - **Railway** — all-in-one (backend + Postgres) → `docs/recipe-railway.md`
 
 Frontend → Vercel (`docs/recipe-vercel.md`). Branches + CI → `docs/recipe-github-cicd.md`.
+
+_Live URL goes here once deployed (added during the session)._
