@@ -1,0 +1,18 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+*.db
+.pytest_cache/
+
+# node
+node_modules/
+dist/
+
+# secrets — keep .env out, keep the example in
+.env
+.env.*
+!.env.example
+
+# os / editor
+.DS_Store

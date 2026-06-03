@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>hello — the smallest frontend</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 32rem; margin: 4rem auto; padding: 0 1rem; }
+    pre { background: #f4f6f6; padding: 1rem; border-radius: 0.5rem; }
+  </style>
+</head>
+<body>
+  <h1>The smallest frontend</h1>
+  <p>Just a file in a browser. It asks the backend one thing: are you alive?</p>
+  <pre id="out">…</pre>
+  <script>
+    // "Frontend talks to backend" — the whole idea, in 3 lines.
+    const API = "http://localhost:8000"
+    fetch(`${API}/health`)
+      .then((r) => r.json())
+      .then((d) => (out.textContent = JSON.stringify(d)))
+      .catch(() => (out.textContent = "backend not running — start it first"))
+  </script>
+</body>
+</html>

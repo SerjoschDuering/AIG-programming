@@ -1,0 +1,9 @@
+:root { font-family: system-ui, sans-serif; color: #16201f; }
+main { max-width: 32rem; margin: 4rem auto; padding: 0 1rem; }
+h1 { margin-bottom: 0.25rem; }
+.hint { color: #5f6f6f; margin-top: 0; }
+form { display: flex; gap: 0.5rem; margin: 1rem 0; }
+input { flex: 1; padding: 0.6rem 0.8rem; border: 1px solid #ccd6d6; border-radius: 0.5rem; }
+button { padding: 0.6rem 1rem; border: 0; border-radius: 0.5rem; background: #0d9488; color: #fff; font-weight: 600; cursor: pointer; }
+ul { list-style: none; padding: 0; }
+li { padding: 0.6rem 0.8rem; border: 1px solid #e3e8e8; border-radius: 0.5rem; margin-bottom: 0.4rem; }
